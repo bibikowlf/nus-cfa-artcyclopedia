@@ -106,7 +106,7 @@ Place this array inside the `<script>` tag of your component. Your HTML template
     ];
 
     // Base path constructed to pull raw images from GitHub Repository
-    const baseImgUrl = "https://raw.githubusercontent.com/henghengyh/nus-cfa-artcyclopedia/main/photos/about/";
+    const baseImgUrl = "https://raw.githubusercontent.com/bibikowlf/nus-cfa-artcyclopedia/main/photos/about/";
     
     // Render and interactive scrolling logic ...
   });
